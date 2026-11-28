@@ -1,4 +1,4 @@
-import{y as R,W as A,w as E,aR as _,an as f,b3 as v,V as n,ah as m,am as g,b4 as B,b1 as F,C as T,e as d,af as U,u as D,b5 as y,a5 as N,b6 as z,b7 as O,b8 as I,b9 as L,aw as Q,ba as V,aY as G}from"./BufferGeometryUtils-DPYhDaOQ.js";const w={name:"CopyShader",uniforms:{tDiffuse:{value:null},opacity:{value:1}},vertexShader:`
+import{y as R,W as A,w as E,aR as _,an as f,b3 as v,V as n,ah as m,am as g,b4 as B,b1 as F,C as T,e as d,af as U,u as D,b5 as y,a5 as N,b6 as z,b7 as O,b8 as I,b9 as L,av as Q,ba as V,aY as G}from"./BufferGeometryUtils-DS56thGP.js";const w={name:"CopyShader",uniforms:{tDiffuse:{value:null},opacity:{value:1}},vertexShader:`
 
 		varying vec2 vUv;
 
