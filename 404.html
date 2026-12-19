@@ -1,11 +1,11 @@
 <!doctype html>
 <html lang="en">
-  <head>
+  <head><script>(function(){function home(u){try{var p=new URL(u,location.href);if(p.origin===location.origin&&p.pathname==='/'){location.assign(p.href);return true}}catch(e){}return false}var push=history.pushState,rep=history.replaceState;history.pushState=function(s,t,u){if(u!=null&&home(u))return;return push.apply(this,arguments)};history.replaceState=function(s,t,u){if(u!=null&&location.pathname!=='/'&&home(u))return;return rep.apply(this,arguments)}})();</script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <title>Jai Ganesh — Python Developer · Automation Engineer</title>
     <meta name="description" content="Jai Ganesh — Python developer and automation engineer building pipelines, backend services, automated reporting and monitoring for high-volume VFX production." />
-    <meta name="theme-color" content="#0e0e0f" />
+    <meta name="theme-color" content="#050304" />
     <!-- Link previews (WhatsApp, LinkedIn, X, Slack...). The image is the final hero, 1200x630, in public/. -->
     <link rel="canonical" href="https://jaiganesh2244.github.io/" />
     <meta property="og:type" content="website" />
@@ -18,11 +18,11 @@
     <meta property="og:image:height" content="630" />
     <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:locale" content="en_IN" />
-    <meta property="og:image:alt" content="Jai Ganesh — a gold laurel-crowned marble bust with the signature Jai Ganesh written across it" />
+    <meta property="og:image:alt" content="Jai Ganesh — a hooded figure in a ruined rune circle under a red storm, a smoke serpent rising behind it, with the signature Jai Ganesh in ember red" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Jai Ganesh — Python Developer · Automation Engineer" />
     <meta name="twitter:description" content="Python developer and automation engineer building pipelines, backend services, automated reporting and monitoring for high-volume VFX production." />
-    <meta name="twitter:image:alt" content="Jai Ganesh — a gold laurel-crowned marble bust with the signature Jai Ganesh written across it" />
+    <meta name="twitter:image:alt" content="Jai Ganesh — a hooded figure in a ruined rune circle under a red storm, a smoke serpent rising behind it, with the signature Jai Ganesh in ember red" />
     <meta name="twitter:image" content="https://jaiganesh2244.github.io/og-image.jpg" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <style>
@@ -37,16 +37,19 @@
           setTimeout(function () { document.documentElement.removeAttribute('data-intro'); }, 12000);
         }
         if (location.pathname === '/') {
-          // Start downloading the 3D statue (3.7 MB) at the very first paint, before the scripts have run.
-          var l = document.createElement('link');
-          l.rel = 'preload'; l.as = 'fetch'; l.href = '/media/hero/statue.glb'; l.crossOrigin = 'anonymous';
-          document.head.appendChild(l);
+          // Start downloading the opening's art at the very first paint, before the scripts have run.
+          ['plate', 'serpent', 'figure', 'smoke'].forEach(function (n) {
+            var l = document.createElement('link');
+            l.rel = 'preload'; l.as = 'image'; l.crossOrigin = 'anonymous'; l.href = '/media/ritual/' + n + '.webp';
+            document.head.appendChild(l);
+          });
         }
       } catch (e) {}
     </script>
-    <script type="module" crossorigin src="/assets/index-BtUl5BSO.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/motion-DXPVyqmB.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-CtneAs4T.css">
+    <script type="module" crossorigin src="/assets/index-CH7vqOdD.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/stack-BhK2dIIr.js">
+    <link rel="modulepreload" crossorigin href="/assets/motion-CtuRN944.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-FC-fYmt1.css">
   </head>
   <body>
     <div id="root"></div>
